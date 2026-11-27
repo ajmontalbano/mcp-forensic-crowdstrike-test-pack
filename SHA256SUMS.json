@@ -1,0 +1,19 @@
+{
+  ".github/workflows/check.yml": "80b624b134ee8848cd49e872d99c053228363e0671f0b1747f80e619f2cbd1b7",
+  ".gitignore": "8ffe9de56bd30c1a95cd945262d6e3ac355ada4111551dde41f67851b9f1fc55",
+  "01-find-content.cql": "2223b3c183f417292f07d7478a248b2fb97fd7e1ae446378ede9b88aea285fe1",
+  "02-follow-request.cql": "b4f5a341f1ad2b8d7119aea8501a019ae96cf98077e8e1fe23c36d842f6e84ad",
+  "03-count-copies.cql": "71b6704268e22413ec83e8d295161a0f396067e1e3a4109a5eb6999fa8662adb",
+  "04-parser-health.cql": "bc6cf8e8bbbd7730aa82f58ed2ea7fdef06e9d84f1c148ba23b925317f1da053",
+  "05-absent-content.cql": "c073b959505bfd4e9291bca792a84cedabdc3f2418be669478bad42d89267099",
+  "LICENSE": "5cbdbfc5f9513a3e214e56d29ec5c2f50e4bd9529c849db465e0e59b551b1525",
+  "README.md": "87fb4d8b5396920ece91424be8f7a4cb3bf3a1f4f772ba0f0609da467a4869c6",
+  "derived-controls.ndjson": "3b8c3a3f41218f1462856504feac66f6e06a445d09a079f352e78429bf52666d",
+  "expected-results.json": "056d46aa8de868c77e28f66a0915162bed15ae672d27b5d18c58340b9cc3f9cd",
+  "package.json": "94c95f08f9f25fd1ef86fa5b7780d854762aa06f8f4cb36a322e3f396c83b488",
+  "parser.cql": "bdcb9df30a2f13d0edcc83b2cf6d2327b52f504e0b86223192e299ce3dc059c8",
+  "sample-pair.ndjson": "65f11fd2b773ffb6b77a39d96f9775671625f31901b2c78c78cb2be08f73be9b",
+  "scripts/check-pack.mjs": "d5ab13f0328ca4b59ce57d9126ca76dee98a5513095ff9a72001dbd6d1f018ee",
+  "scripts/fixture-model.mjs": "d434ffde48380ab9c9041782a76b37211e17c203b7165f1e4e3eac985da0d541",
+  "scripts/sse.mjs": "ea2e457dfa8d67631f07e664f4a147de6f57722704a333250804da17468fc861"
+}

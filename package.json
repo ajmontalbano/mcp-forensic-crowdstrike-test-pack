@@ -1,0 +1,15 @@
+{
+  "name": "mcp-forensic-crowdstrike-test-pack",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Sanitized MCP forensic fixtures and candidate CrowdStrike CQL acceptance pack",
+  "license": "MIT",
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "lint": "node --check scripts/fixture-model.mjs && node --check scripts/sse.mjs && node --check scripts/check-pack.mjs && git diff --check",
+    "test": "node scripts/check-pack.mjs"
+  }
+}

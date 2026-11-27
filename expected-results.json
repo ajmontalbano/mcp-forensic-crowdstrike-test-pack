@@ -1,0 +1,88 @@
+{
+  "schema": "summitstone-forensic-cql-v1",
+  "status": "locally-verified-crowdstrike-unvalidated",
+  "generatedAt": "2026-11-26T08:13:24.116Z",
+  "sanitization": "Headers, AccountID and unknown outer fields removed; LabSample added; six allowlisted source fields including Payload unchanged. No customer data.",
+  "queryWindowUTC": {
+    "start": "2026-11-25T22:06:50Z",
+    "end": "2026-11-25T22:07:20Z"
+  },
+  "gatewayRequestId": "32b6589e88000395b77e2ae400000001",
+  "inputRecords": 2,
+  "uniqueCopyIds": 2,
+  "contentSearchHits": 1,
+  "absentContentHits": 0,
+  "parserHealthHits": 0,
+  "followRequestHits": 2,
+  "expectedPhases": [
+    "request",
+    "response"
+  ],
+  "needle": "@cloudflare/vitest-plugin",
+  "file": {
+    "uri": "repo://ajmontalbano/summitstone/sha/3632acfccc06305643fc23752018c4747ba38b99/contents/package.json",
+    "utf8Bytes": 2692,
+    "gitBlobSha": "3aa5164838007aa6d72369e349b4079c9db52fb0",
+    "textSha256": "26b79e140f840cb434e12eb2e918bbfb5fb2f95bffe58d34c63b707cbc752237"
+  },
+  "request": {
+    "owner": "ajmontalbano",
+    "repo": "summitstone",
+    "path": "package.json",
+    "sha": "3632acfccc06305643fc23752018c4747ba38b99"
+  },
+  "copies": [
+    {
+      "copyId": "b7aa11bd949b4fcaa2ff745f96a6c620",
+      "phase": "request",
+      "payloadSha256": "5e7fbfbb261283ddcc996d83623a6b1699f87ca0f2a4a1d036c87835d3e6d7ec",
+      "status": "parsed"
+    },
+    {
+      "copyId": "e7a14c38815c41f6b350c5c95a4ee3c4",
+      "phase": "response",
+      "payloadSha256": "84ed0acbb42b5d59bbc8e6b12262d0eb387e787572f97432b5220a3b742642d5",
+      "status": "parsed"
+    }
+  ],
+  "controls": [
+    {
+      "name": "invalid-base64",
+      "expectedStatus": "unsupported_or_invalid_payload",
+      "locallyObservedStatus": "unsupported_or_invalid_payload"
+    },
+    {
+      "name": "multiple-sse-frames",
+      "expectedStatus": "unsupported_or_invalid_payload",
+      "locallyObservedStatus": "unsupported_or_invalid_payload"
+    },
+    {
+      "name": "incomplete-sse",
+      "expectedStatus": "unsupported_or_invalid_payload",
+      "locallyObservedStatus": "unsupported_or_invalid_payload"
+    },
+    {
+      "name": "multiline-sse",
+      "expectedStatus": "unsupported_or_invalid_payload",
+      "locallyObservedStatus": "unsupported_or_invalid_payload"
+    },
+    {
+      "name": "request-only",
+      "expectedStatus": "parsed",
+      "locallyObservedStatus": "parsed"
+    },
+    {
+      "name": "unicode-resource-slot-zero",
+      "expectedStatus": "parsed",
+      "locallyObservedStatus": "parsed"
+    }
+  ],
+  "limits": [
+    "CQL not compiled or executed",
+    "single complete SSE data line only",
+    "resource slot 1 then 0 only; not all resources",
+    "base64/UTF-8 behavior differs between Node and CQL",
+    "no user or original-prompt attribution",
+    "no ingestion/retention/access-control validation"
+  ]
+}
